@@ -1,0 +1,8 @@
+# Minimal requirements to reproduce the analysis.
+# (All are available on PyPI.)
+
+pandas
+numpy
+matplotlib
+statsmodels
+scikit-learn

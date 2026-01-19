@@ -1,0 +1,7 @@
+metric,value
+Baseline (recent avg) total trips,79342.17857142857
+Baseline (recent avg) active vehicles,8446.32142857143
+Target total trips (+15%),91243.50535714284
+Utilisation target (recent 75th pct trips per vehicle),9.93996683714423
+Active vehicles required to hit utilisation target,9179.457723760099
+Additional active vehicles vs baseline,733.1362951886695
